@@ -1,0 +1,7 @@
+node_modules
+dist
+.venv
+backend/data
+test-results
+package-lock.json
+THIRD-PARTY-NOTICES.md
